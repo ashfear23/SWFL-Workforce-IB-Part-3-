@@ -1,0 +1,6 @@
+check,region,calculated,expected,passed
+"Employed ages 55-64, 2023 (Part 2)",Southwest Florida,118744,118744,TRUE
+"Employed ages 55-64, 2023 (Part 2)",Florida,1858652,1858652,TRUE
+"Employed ages 55-64, 2023 (Part 2)",United States,27164432,27164432,TRUE
+"Quarters where turnover matches Census, ages 55-64",Florida,39,39,TRUE
+"Jobs ages 19-64, 2024: sum of industries vs. total",Florida,8650620.75,8650621,TRUE

@@ -2,3 +2,11 @@
 .Rhistory
 .RData
 .Ruserdata
+usa_*.dat
+usa_*.dat.gz
+
+# Raw and licensed data: keep off GitHub
+usa_*.xml
+qwi_extract*.csv
+data_intermediate/
+.DS_Store
